@@ -10,6 +10,16 @@
 
 <br/><br/>
 
+<img src="./assets/h-galaga.svg" alt="lishika@dev:~$ ./galaga --play" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lishhhh07/Lishhhh07/pacman-output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lishhhh07/Lishhhh07/pacman-output/galaga-contribution-graph.svg">
+  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/Lishhhh07/Lishhhh07/pacman-output/galaga-contribution-graph.svg" width="100%">
+</picture>
+
+<br/><br/>
+
 <img src="./assets/h-stats.svg" alt="lishika@dev:~$ git log --stat" width="100%" />
 
 <img src="./assets/stats.svg" alt="Live GitHub stats: contributions in the last year, merged pull requests and top languages" width="100%" />
