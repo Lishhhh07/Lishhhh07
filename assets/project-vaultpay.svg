@@ -1,39 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="244" viewBox="0 0 440 244" fill="none">
 <defs>
-<filter id="neon" x="-30%" y="-40%" width="160%" height="180%">
-  <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
-  <feFlood flood-color="#22d3ee" flood-opacity=".7"/>
-  <feComposite in2="b" operator="in" result="c"/>
-  <feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-<filter id="glow" x="-30%" y="-40%" width="160%" height="180%">
-  <feGaussianBlur in="SourceGraphic" stdDeviation="2.6" result="b"/>
-  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-  <rect width="4" height="1" fill="#22d3ee" opacity=".045"/>
-</pattern>
 <radialGradient id="rg" cx=".5" cy=".5" r=".5">
-  <stop offset="0" stop-color="#22d3ee" stop-opacity=".20"/>
-  <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  <stop offset="0" stop-color="#56b6c2" stop-opacity=".20"/>
+  <stop offset="1" stop-color="#56b6c2" stop-opacity="0"/>
 </radialGradient>
 <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#22d3ee" stop-opacity=".9"/>
-  <stop offset=".55" stop-color="#22d3ee" stop-opacity=".25"/>
-  <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  <stop offset="0" stop-color="#56b6c2" stop-opacity=".9"/>
+  <stop offset=".55" stop-color="#56b6c2" stop-opacity=".25"/>
+  <stop offset="1" stop-color="#56b6c2" stop-opacity="0"/>
 </linearGradient>
 <linearGradient id="btn" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#2563eb"/>
-  <stop offset="1" stop-color="#22d3ee"/>
+  <stop offset="0" stop-color="#56b6c2"/>
+  <stop offset="1" stop-color="#56b6c2"/>
 </linearGradient>
 <linearGradient id="barfill" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#2563eb"/>
-  <stop offset="1" stop-color="#22d3ee"/>
+  <stop offset="0" stop-color="#56b6c2"/>
+  <stop offset="1" stop-color="#56b6c2"/>
 </linearGradient>
 </defs>
 <style>
 text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Courier New',monospace}
-.d{font-family:'Orbitron','Rajdhani','Segoe UI','Trebuchet MS',Verdana,sans-serif}
+.d{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif}
 .a{animation:show .4s ease-out both}
 .cur{animation:blink 1.1s steps(1) infinite}
 .pulse{animation:pulse 2s ease-in-out infinite}
@@ -44,23 +31,22 @@ text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Courier 
 @keyframes grow{from{width:0}}
 </style>
 
-<rect width="440" height="244" rx="14" fill="#060c17"/>
+<rect width="440" height="244" rx="14" fill="#0d1017"/>
 <clipPath id="win"><rect width="440" height="244" rx="14"/></clipPath>
 <g clip-path="url(#win)">
-  <rect width="440" height="38" fill="#0a1527"/>
-  <rect y="38" width="440" height="1" fill="#15405c"/>
-  <circle cx="24" cy="19" r="5.5" fill="#22d3ee"/><circle cx="44" cy="19" r="5.5" fill="#38bdf8"/><circle cx="64" cy="19" r="5.5" fill="#243a52"/><text x="220.0" y="23" font-size="12" fill="#6b829a" text-anchor="middle" >~/projects/vaultpay</text><circle class="pulse" cx="361.0" cy="19" r="3.5" fill="#22d3ee"/><text x="416" y="23" font-size="10" fill="#22d3ee" text-anchor="end" letter-spacing="1.5" >PUBLIC</text>
-  <g class="a" style="animation-delay:0.15s"><text x="24" y="84" font-size="25" fill="#22d3ee" font-weight="800" filter="url(#glow)" class="d" >Vaultpay</text></g>
-<g class="a" style="animation-delay:0.30s"><text x="24" y="114" font-size="13" fill="#d7e3f0" >Paytm-style payments platform in a Turborepo</text></g>
-<g class="a" style="animation-delay:0.40s"><text x="24" y="133" font-size="13" fill="#d7e3f0" >monorepo. Hold a wallet, send money to friends,</text></g>
-<g class="a" style="animation-delay:0.50s"><text x="24" y="152" font-size="13" fill="#d7e3f0" >pay merchants by QR or link, with merchant KYC</text></g>
-<g class="a" style="animation-delay:0.60s"><text x="24" y="171" font-size="13" fill="#d7e3f0" >onboarding.</text></g>
-<g class="a" style="animation-delay:0.60s"><rect x="24.0" y="192" width="94.6" height="24" rx="12.0" fill="#22d3ee" fill-opacity=".07" stroke="#22d3ee" stroke-opacity=".45"/><text x="35" y="207.85" font-size="11" fill="#d7e3f0" >#TypeScript</text></g>
-<g class="a" style="animation-delay:0.70s"><rect x="126.6" y="192" width="88.0" height="24" rx="12.0" fill="#38bdf8" fill-opacity=".07" stroke="#38bdf8" stroke-opacity=".45"/><text x="137.6" y="207.85" font-size="11" fill="#d7e3f0" >#Turborepo</text></g>
-<g class="a" style="animation-delay:0.80s"><rect x="222.6" y="192" width="81.4" height="24" rx="12.0" fill="#38bdf8" fill-opacity=".07" stroke="#38bdf8" stroke-opacity=".45"/><text x="233.6" y="207.85" font-size="11" fill="#d7e3f0" >#Payments</text></g>
-<text x="24" y="232" font-size="11" fill="#6b829a" >→ github.com/Lishhhh07/Vaultpay</text>
-  <rect width="440" height="244" fill="url(#scan)"/>
+  <rect width="440" height="38" fill="#161a21"/>
+  <rect y="38" width="440" height="1" fill="#2d333b"/>
+  <circle cx="24" cy="19" r="5.5" fill="#c4606a"/><circle cx="44" cy="19" r="5.5" fill="#c8a86b"/><circle cx="64" cy="19" r="5.5" fill="#86ad6e"/><text x="220.0" y="23" font-size="12" fill="#8b949e" text-anchor="middle" >~/projects/vaultpay</text><circle class="pulse" cx="361.0" cy="19" r="3.5" fill="#56b6c2"/><text x="416" y="23" font-size="10" fill="#56b6c2" text-anchor="end" letter-spacing="1.5" >PUBLIC</text>
+  <g class="a" style="animation-delay:0.15s"><text x="24" y="84" font-size="25" fill="#56b6c2" font-weight="800" class="d" >Vaultpay</text></g>
+<g class="a" style="animation-delay:0.30s"><text x="24" y="114" font-size="13" fill="#c9d1d9" >Paytm-style payments platform in a Turborepo</text></g>
+<g class="a" style="animation-delay:0.40s"><text x="24" y="133" font-size="13" fill="#c9d1d9" >monorepo. Hold a wallet, send money to friends,</text></g>
+<g class="a" style="animation-delay:0.50s"><text x="24" y="152" font-size="13" fill="#c9d1d9" >pay merchants by QR or link, with merchant KYC</text></g>
+<g class="a" style="animation-delay:0.60s"><text x="24" y="171" font-size="13" fill="#c9d1d9" >onboarding.</text></g>
+<g class="a" style="animation-delay:0.60s"><rect x="24.0" y="192" width="94.6" height="24" rx="12.0" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><text x="35" y="207.85" font-size="11" fill="#c9d1d9" >#TypeScript</text></g>
+<g class="a" style="animation-delay:0.70s"><rect x="126.6" y="192" width="88.0" height="24" rx="12.0" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><text x="137.6" y="207.85" font-size="11" fill="#c9d1d9" >#Turborepo</text></g>
+<g class="a" style="animation-delay:0.80s"><rect x="222.6" y="192" width="81.4" height="24" rx="12.0" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><text x="233.6" y="207.85" font-size="11" fill="#c9d1d9" >#Payments</text></g>
+<text x="24" y="232" font-size="11" fill="#8b949e" >→ github.com/Lishhhh07/Vaultpay</text>
 </g>
-<rect x=".5" y=".5" width="439" height="243" rx="14" stroke="#15405c"/>
+<rect x=".5" y=".5" width="439" height="243" rx="14" stroke="#2d333b"/>
 
 </svg>
