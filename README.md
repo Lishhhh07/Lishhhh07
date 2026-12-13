@@ -6,106 +6,32 @@
 
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Lishika — terminal card: 'I build things that somehow work', full-stack developer and open-source contributor" width="860" />
+<img src="./assets/hero.svg" alt="Lishika — terminal card: 'I build things that somehow work', full-stack developer and open-source contributor" width="100%" />
 
 <br/><br/>
 
-<samp>
-I build full-stack applications, contribute to open source,<br/>
-and spend an unreasonable amount of time making things look just right.<br/><br/>
-Current mission: turning ideas into projects and projects into production.
-</samp>
+<img src="./assets/h-stats.svg" alt="lishika@dev:~$ git log --stat" width="100%" />
 
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/h-galaga.svg" alt="lishika@dev:~$ ./galaga --play" width="860" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Lishhhh07/Lishhhh07/pacman-output/galaga-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Lishhhh07/Lishhhh07/pacman-output/galaga-contribution-graph.svg">
-  <img alt="Contribution graph played as a Galaga game"
-    src="https://raw.githubusercontent.com/Lishhhh07/Lishhhh07/pacman-output/galaga-contribution-graph.svg" width="860">
-</picture>
-
-<samp>🐛 debugging my own debugging</samp>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/h-stats.svg" alt="lishika@dev:~$ git log --stat" width="860" />
-
-<img src="./assets/stats.svg" alt="Live GitHub stats: contributions in the last year, merged pull requests, repositories, followers and top languages" width="860" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Lishhhh07&locale=en&mode=daily&hide_border=false&border_radius=14&background=060C17&border=15405C&stroke=15405C&ring=22D3EE&fire=38BDF8&currStreakNum=F1F8FF&sideNums=F1F8FF&currStreakLabel=22D3EE&sideLabels=D7E3F0&dates=6B829A" height="150" alt="GitHub streak" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/h-stack.svg" alt="lishika@dev:~$ npm ls --depth=0" width="860" />
-
-<img src="./assets/stack.svg" alt="Tech stack as a dependency tree — languages: TypeScript, JavaScript, Python, Java, C, C++, MATLAB. Frontend: React, Next.js, Tailwind, Bootstrap, HTML5. Backend: Node.js, Express, FastAPI. Databases: PostgreSQL, MySQL, MongoDB, Redis, Firebase. Tooling: Git, VS Code, Turborepo, OpenEnv, Google Cloud, npm, Figma, Canva, Notion" width="860" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/h-projects.svg" alt="lishika@dev:~$ ls -la ./projects/" width="860" />
-
-<p align="center">
-  <img src="./assets/project-secsphere.svg" alt="SecSphere — AI-powered security for code, cloud and access" width="420" />
-  <a href="https://github.com/Lishhhh07/Vaultpay"><img src="./assets/project-vaultpay.svg" alt="Vaultpay — Paytm-style payments platform in a Turborepo monorepo" width="420" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Lishhhh07/Estate-Vault"><img src="./assets/project-estate-vault.svg" alt="Estate-Vault — GriefSync, asset extraction and succession-law conflict detection" width="420" /></a>
-  <a href="https://github.com/Lishhhh07/Tetris-hf"><img src="./assets/project-tetris-hf.svg" alt="Tetris-hf — teaching LLMs long-horizon planning on OpenEnv" width="420" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Lishhhh07/Transactionlabfinal"><img src="./assets/project-transactionlab.svg" alt="TransactionLab — DBMS transaction simulator" width="420" /></a>
-  <a href="https://github.com/Lishhhh07/ReceiptVault"><img src="./assets/project-receiptvault.svg" alt="ReceiptVault — fork of printf-sourav/ReceiptVaultFinal" width="420" /></a>
-</p>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/h-achievements.svg" alt="lishika@dev:~$ cat achievements.log" width="860" />
-
-<img src="./assets/achievements.svg" alt="Achievements: GirlScript Summer of Code '26 Top 300 of 43,585; 20+ merged pull requests; Meta PyTorch OpenEnv Scalar hackathon finalist" width="860" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/h-contact.svg" alt="lishika@dev:~$ ./contact --now" width="860" />
-
-<a href="https://www.linkedin.com/in/lishika1/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-22D3EE?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=060C17" alt="LinkedIn" /></a>
-&nbsp;
-<a href="https://github.com/Lishhhh07" target="_blank"><img src="https://img.shields.io/badge/GitHub-Follow-38BDF8?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=060C17" alt="GitHub" /></a>
+<img src="./assets/stats.svg" alt="Live GitHub stats: contributions in the last year, merged pull requests and top languages" width="100%" />
 
 <br/><br/>
 
-<img src="./assets/footer.svg" alt="Animated typing footer: turning ideas into projects, projects into production" width="720" />
+<img src="./assets/h-projects.svg" alt="lishika@dev:~$ ls -la ./projects/" width="100%" />
+
+<p align="center">
+  <a href="https://github.com/Lishhhh07/Vaultpay"><img src="./assets/project-vaultpay.svg" alt="Vaultpay — Paytm-style payments platform in a Turborepo monorepo" width="49%" /></a>
+  <a href="https://github.com/Lishhhh07/Estate-Vault"><img src="./assets/project-estate-vault.svg" alt="Estate-Vault — GriefSync, asset extraction and succession-law conflict detection" width="49%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Lishhhh07/Tetris-hf"><img src="./assets/project-tetris-hf.svg" alt="Tetris-hf — teaching LLMs long-horizon planning on OpenEnv" width="49%" /></a>
+  <a href="https://github.com/Lishhhh07/Transactionlabfinal"><img src="./assets/project-transactionlab.svg" alt="TransactionLab — DBMS transaction simulator" width="49%" /></a>
+</p>
+
+<br/>
+
+<img src="./assets/h-achievements.svg" alt="lishika@dev:~$ cat achievements.log" width="100%" />
+
+<img src="./assets/achievements.svg" alt="Achievements: GirlScript Summer of Code '26 Top 300 of 43,585; 20+ merged pull requests; Meta PyTorch OpenEnv Scalar hackathon finalist" width="100%" />
 
 </div>
