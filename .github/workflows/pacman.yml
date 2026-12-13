@@ -2,8 +2,8 @@ name: Generate Pacman
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # every 12 hours
-  workflow_dispatch:          # keeps the manual button
+    - cron: "0 0 * * *"
+  workflow_dispatch:        # keeps the manual button
   push:
     branches: [main]          # also runs when you push changes
 
