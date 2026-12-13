@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="244" viewBox="0 0 440 244" fill="none">
 <defs>
 <radialGradient id="rg" cx=".5" cy=".5" r=".5">
-  <stop offset="0" stop-color="#56b6c2" stop-opacity=".20"/>
-  <stop offset="1" stop-color="#56b6c2" stop-opacity="0"/>
+  <stop offset="0" stop-color="#6c9fa8" stop-opacity=".20"/>
+  <stop offset="1" stop-color="#6c9fa8" stop-opacity="0"/>
 </radialGradient>
 <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2" stop-opacity=".9"/>
-  <stop offset=".55" stop-color="#56b6c2" stop-opacity=".25"/>
-  <stop offset="1" stop-color="#56b6c2" stop-opacity="0"/>
+  <stop offset="0" stop-color="#6c9fa8" stop-opacity=".9"/>
+  <stop offset=".55" stop-color="#6c9fa8" stop-opacity=".25"/>
+  <stop offset="1" stop-color="#6c9fa8" stop-opacity="0"/>
 </linearGradient>
 <linearGradient id="btn" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2"/>
-  <stop offset="1" stop-color="#56b6c2"/>
+  <stop offset="0" stop-color="#6c9fa8"/>
+  <stop offset="1" stop-color="#6c9fa8"/>
 </linearGradient>
 <linearGradient id="barfill" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2"/>
-  <stop offset="1" stop-color="#56b6c2"/>
+  <stop offset="0" stop-color="#6c9fa8"/>
+  <stop offset="1" stop-color="#6c9fa8"/>
 </linearGradient>
 </defs>
 <style>
@@ -36,15 +36,15 @@ text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Courier 
 <g clip-path="url(#win)">
   <rect width="440" height="38" fill="#161a21"/>
   <rect y="38" width="440" height="1" fill="#2d333b"/>
-  <circle cx="24" cy="19" r="5.5" fill="#c4606a"/><circle cx="44" cy="19" r="5.5" fill="#c8a86b"/><circle cx="64" cy="19" r="5.5" fill="#86ad6e"/><text x="220.0" y="23" font-size="12" fill="#8b949e" text-anchor="middle" >~/projects/estate-vault</text><circle class="pulse" cx="361.0" cy="19" r="3.5" fill="#56b6c2"/><text x="416" y="23" font-size="10" fill="#56b6c2" text-anchor="end" letter-spacing="1.5" >PUBLIC</text>
-  <g class="a" style="animation-delay:0.15s"><text x="24" y="84" font-size="25" fill="#56b6c2" font-weight="800" class="d" >Estate-Vault</text></g>
+  <circle cx="24" cy="19" r="5.5" fill="#c4606a"/><circle cx="44" cy="19" r="5.5" fill="#c8a86b"/><circle cx="64" cy="19" r="5.5" fill="#86ad6e"/><text x="220.0" y="23" font-size="12" fill="#8b949e" text-anchor="middle" >~/projects/estate-vault</text><circle class="pulse" cx="361.0" cy="19" r="3.5" fill="#6c9fa8"/><text x="416" y="23" font-size="10" fill="#6c9fa8" text-anchor="end" letter-spacing="1.5" >PUBLIC</text>
+  <g class="a" style="animation-delay:0.15s"><text x="24" y="84" font-size="25" fill="#6c9fa8" font-weight="800" class="d" >Estate-Vault</text></g>
 <g class="a" style="animation-delay:0.30s"><text x="24" y="114" font-size="13" fill="#c9d1d9" >GriefSync pulls assets out of insurance and bank</text></g>
 <g class="a" style="animation-delay:0.40s"><text x="24" y="133" font-size="13" fill="#c9d1d9" >PDFs, flags nominee vs heir conflicts under Indian</text></g>
 <g class="a" style="animation-delay:0.50s"><text x="24" y="152" font-size="13" fill="#c9d1d9" >succession law, drafts a will and runs lifeline</text></g>
 <g class="a" style="animation-delay:0.60s"><text x="24" y="171" font-size="13" fill="#c9d1d9" >check-ins.</text></g>
-<g class="a" style="animation-delay:0.60s"><rect x="24.0" y="192" width="94.6" height="24" rx="12.0" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><text x="35" y="207.85" font-size="11" fill="#c9d1d9" >#TypeScript</text></g>
-<g class="a" style="animation-delay:0.70s"><rect x="126.6" y="192" width="94.6" height="24" rx="12.0" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><text x="137.6" y="207.85" font-size="11" fill="#c9d1d9" >#Legal-tech</text></g>
-<g class="a" style="animation-delay:0.80s"><rect x="229.2" y="192" width="101.2" height="24" rx="12.0" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><text x="240.2" y="207.85" font-size="11" fill="#c9d1d9" >#PDF parsing</text></g>
+<g class="a" style="animation-delay:0.60s"><rect x="24.0" y="192" width="94.6" height="24" rx="12.0" fill="#6c9fa8" fill-opacity=".07" stroke="#6c9fa8" stroke-opacity=".45"/><text x="35" y="207.85" font-size="11" fill="#c9d1d9" >#TypeScript</text></g>
+<g class="a" style="animation-delay:0.70s"><rect x="126.6" y="192" width="94.6" height="24" rx="12.0" fill="#7c9cbf" fill-opacity=".07" stroke="#7c9cbf" stroke-opacity=".45"/><text x="137.6" y="207.85" font-size="11" fill="#c9d1d9" >#Legal-tech</text></g>
+<g class="a" style="animation-delay:0.80s"><rect x="229.2" y="192" width="101.2" height="24" rx="12.0" fill="#7c9cbf" fill-opacity=".07" stroke="#7c9cbf" stroke-opacity=".45"/><text x="240.2" y="207.85" font-size="11" fill="#c9d1d9" >#PDF parsing</text></g>
 <text x="24" y="232" font-size="11" fill="#8b949e" >→ github.com/Lishhhh07/Estate-Vault</text>
 </g>
 <rect x=".5" y=".5" width="439" height="243" rx="14" stroke="#2d333b"/>

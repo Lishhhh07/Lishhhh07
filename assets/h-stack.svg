@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="46" viewBox="0 0 900 46" fill="none">
 <defs>
 <radialGradient id="rg" cx=".5" cy=".5" r=".5">
-  <stop offset="0" stop-color="#56b6c2" stop-opacity=".20"/>
-  <stop offset="1" stop-color="#56b6c2" stop-opacity="0"/>
+  <stop offset="0" stop-color="#6c9fa8" stop-opacity=".20"/>
+  <stop offset="1" stop-color="#6c9fa8" stop-opacity="0"/>
 </radialGradient>
 <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2" stop-opacity=".9"/>
-  <stop offset=".55" stop-color="#56b6c2" stop-opacity=".25"/>
-  <stop offset="1" stop-color="#56b6c2" stop-opacity="0"/>
+  <stop offset="0" stop-color="#6c9fa8" stop-opacity=".9"/>
+  <stop offset=".55" stop-color="#6c9fa8" stop-opacity=".25"/>
+  <stop offset="1" stop-color="#6c9fa8" stop-opacity="0"/>
 </linearGradient>
 <linearGradient id="btn" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2"/>
-  <stop offset="1" stop-color="#56b6c2"/>
+  <stop offset="0" stop-color="#6c9fa8"/>
+  <stop offset="1" stop-color="#6c9fa8"/>
 </linearGradient>
 <linearGradient id="barfill" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2"/>
-  <stop offset="1" stop-color="#56b6c2"/>
+  <stop offset="0" stop-color="#6c9fa8"/>
+  <stop offset="1" stop-color="#6c9fa8"/>
 </linearGradient>
 </defs>
 <style>
@@ -30,5 +30,5 @@ text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Courier 
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
 @keyframes grow{from{width:0}}
 @keyframes type{from{width:0}to{width:399px}}.tp{animation:type 1.12s steps(24) .25s both}</style>
-<clipPath id="tc"><rect class="tp" x="0" y="0" height="46" width="399"/></clipPath><g clip-path="url(#tc)"><text x="6" y="29" font-size="15" fill="#e6edf3"><tspan fill="#56b6c2" font-weight="700">lishika@dev</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#61afef">~</tspan><tspan fill="#e6edf3">$ </tspan><tspan>npm ls --depth=0</tspan><tspan class="cur" fill="#56b6c2">_</tspan></text></g><rect x="6" y="40" width="888" height="1.5" fill="url(#line)"/>
+<clipPath id="tc"><rect class="tp" x="0" y="0" height="46" width="399"/></clipPath><g clip-path="url(#tc)"><text x="6" y="29" font-size="15" fill="#e6edf3"><tspan fill="#6c9fa8" font-weight="700">lishika@dev</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#7c9cbf">~</tspan><tspan fill="#e6edf3">$ </tspan><tspan>npm ls --depth=0</tspan><tspan class="cur" fill="#6c9fa8">_</tspan></text></g><rect x="6" y="40" width="888" height="1.5" fill="url(#line)"/>
 </svg>

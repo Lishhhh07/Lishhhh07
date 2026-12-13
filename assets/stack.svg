@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="442" viewBox="0 0 900 442" fill="none">
 <defs>
 <radialGradient id="rg" cx=".5" cy=".5" r=".5">
-  <stop offset="0" stop-color="#56b6c2" stop-opacity=".20"/>
-  <stop offset="1" stop-color="#56b6c2" stop-opacity="0"/>
+  <stop offset="0" stop-color="#6c9fa8" stop-opacity=".20"/>
+  <stop offset="1" stop-color="#6c9fa8" stop-opacity="0"/>
 </radialGradient>
 <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2" stop-opacity=".9"/>
-  <stop offset=".55" stop-color="#56b6c2" stop-opacity=".25"/>
-  <stop offset="1" stop-color="#56b6c2" stop-opacity="0"/>
+  <stop offset="0" stop-color="#6c9fa8" stop-opacity=".9"/>
+  <stop offset=".55" stop-color="#6c9fa8" stop-opacity=".25"/>
+  <stop offset="1" stop-color="#6c9fa8" stop-opacity="0"/>
 </linearGradient>
 <linearGradient id="btn" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2"/>
-  <stop offset="1" stop-color="#56b6c2"/>
+  <stop offset="0" stop-color="#6c9fa8"/>
+  <stop offset="1" stop-color="#6c9fa8"/>
 </linearGradient>
 <linearGradient id="barfill" x1="0" x2="1" y1="0" y2="0">
-  <stop offset="0" stop-color="#56b6c2"/>
-  <stop offset="1" stop-color="#56b6c2"/>
+  <stop offset="0" stop-color="#6c9fa8"/>
+  <stop offset="1" stop-color="#6c9fa8"/>
 </linearGradient>
 </defs>
 <style>
@@ -36,24 +36,24 @@ text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Courier 
 <g clip-path="url(#win)">
   <rect width="900" height="38" fill="#161a21"/>
   <rect y="38" width="900" height="1" fill="#2d333b"/>
-  <circle cx="24" cy="19" r="5.5" fill="#c4606a"/><circle cx="44" cy="19" r="5.5" fill="#c8a86b"/><circle cx="64" cy="19" r="5.5" fill="#86ad6e"/><text x="450.0" y="23" font-size="12" fill="#8b949e" text-anchor="middle" >lishika@dev — npm ls</text><circle class="pulse" cx="798.5" cy="19" r="3.5" fill="#56b6c2"/><text x="876" y="23" font-size="10" fill="#56b6c2" text-anchor="end" letter-spacing="1.5" >INSTALLED</text>
+  <circle cx="24" cy="19" r="5.5" fill="#c4606a"/><circle cx="44" cy="19" r="5.5" fill="#c8a86b"/><circle cx="64" cy="19" r="5.5" fill="#86ad6e"/><text x="450.0" y="23" font-size="12" fill="#8b949e" text-anchor="middle" >lishika@dev — npm ls</text><circle class="pulse" cx="798.5" cy="19" r="3.5" fill="#6c9fa8"/><text x="876" y="23" font-size="10" fill="#6c9fa8" text-anchor="end" letter-spacing="1.5" >INSTALLED</text>
   <line x1="52" y1="122" x2="52" y2="350" stroke="#2d333b" stroke-width="1.5"/>
-<g class="a" style="animation-delay:0.10s"><text x="30" y="70" font-size="13" fill="#56b6c2" font-weight="700" >$</text><text x="48" y="70" font-size="13" fill="#e6edf3" >npm ls --depth=0</text></g>
-<g class="a" style="animation-delay:0.20s"><text x="30" y="94" font-size="13" fill="#61afef" >lishika-dev@1.0.0</text><text x="166" y="94" font-size="13" fill="#8b949e" >/home/lishika</text></g>
-<g class="a" style="animation-delay:0.30s"><line x1="52" y1="142" x2="74" y2="142" stroke="#2d333b" stroke-width="1.5"/><text x="84" y="146" font-size="14" fill="#56b6c2" font-weight="700" >languages</text></g>
-<g class="a" style="animation-delay:0.30s"><rect x="232.0" y="128" width="105.0" height="28" rx="14" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><circle cx="245.0" cy="142" r="3" fill="#56b6c2"/><text x="255" y="146.5" font-size="13" fill="#c9d1d9" >TypeScript</text></g>
-<g class="a" style="animation-delay:0.33s"><rect x="347.0" y="128" width="105.0" height="28" rx="14" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><circle cx="360.0" cy="142" r="3" fill="#56b6c2"/><text x="370.0" y="146.5" font-size="13" fill="#c9d1d9" >JavaScript</text></g>
-<g class="a" style="animation-delay:0.36s"><rect x="462.0" y="128" width="73.4" height="28" rx="14" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><circle cx="475.0" cy="142" r="3" fill="#56b6c2"/><text x="485.0" y="146.5" font-size="13" fill="#c9d1d9" >Python</text></g>
-<g class="a" style="animation-delay:0.39s"><rect x="545.4" y="128" width="57.6" height="28" rx="14" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><circle cx="558.4" cy="142" r="3" fill="#56b6c2"/><text x="568.4" y="146.5" font-size="13" fill="#c9d1d9" >Java</text></g>
-<g class="a" style="animation-delay:0.42s"><rect x="613.0" y="128" width="33.9" height="28" rx="14" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><circle cx="626.0" cy="142" r="3" fill="#56b6c2"/><text x="636.0" y="146.5" font-size="13" fill="#c9d1d9" >C</text></g>
-<g class="a" style="animation-delay:0.45s"><rect x="656.9" y="128" width="49.7" height="28" rx="14" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><circle cx="669.9" cy="142" r="3" fill="#56b6c2"/><text x="679.9" y="146.5" font-size="13" fill="#c9d1d9" >C++</text></g>
-<g class="a" style="animation-delay:0.48s"><rect x="716.6" y="128" width="73.4" height="28" rx="14" fill="#56b6c2" fill-opacity=".07" stroke="#56b6c2" stroke-opacity=".45"/><circle cx="729.6" cy="142" r="3" fill="#56b6c2"/><text x="739.6" y="146.5" font-size="13" fill="#c9d1d9" >MATLAB</text></g>
-<g class="a" style="animation-delay:0.51s"><line x1="52" y1="194" x2="74" y2="194" stroke="#2d333b" stroke-width="1.5"/><text x="84" y="198" font-size="14" fill="#61afef" font-weight="700" >frontend</text></g>
-<g class="a" style="animation-delay:0.51s"><rect x="232.0" y="180" width="65.5" height="28" rx="14" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><circle cx="245.0" cy="194" r="3" fill="#61afef"/><text x="255" y="198.5" font-size="13" fill="#c9d1d9" >React</text></g>
-<g class="a" style="animation-delay:0.54s"><rect x="307.5" y="180" width="81.3" height="28" rx="14" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><circle cx="320.5" cy="194" r="3" fill="#61afef"/><text x="330.5" y="198.5" font-size="13" fill="#c9d1d9" >Next.js</text></g>
-<g class="a" style="animation-delay:0.57s"><rect x="398.8" y="180" width="120.8" height="28" rx="14" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><circle cx="411.8" cy="194" r="3" fill="#61afef"/><text x="421.8" y="198.5" font-size="13" fill="#c9d1d9" >Tailwind CSS</text></g>
-<g class="a" style="animation-delay:0.60s"><rect x="529.6" y="180" width="97.1" height="28" rx="14" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><circle cx="542.6" cy="194" r="3" fill="#61afef"/><text x="552.6" y="198.5" font-size="13" fill="#c9d1d9" >Bootstrap</text></g>
-<g class="a" style="animation-delay:0.63s"><rect x="636.7" y="180" width="65.5" height="28" rx="14" fill="#61afef" fill-opacity=".07" stroke="#61afef" stroke-opacity=".45"/><circle cx="649.7" cy="194" r="3" fill="#61afef"/><text x="659.7" y="198.5" font-size="13" fill="#c9d1d9" >HTML5</text></g>
+<g class="a" style="animation-delay:0.10s"><text x="30" y="70" font-size="13" fill="#6c9fa8" font-weight="700" >$</text><text x="48" y="70" font-size="13" fill="#e6edf3" >npm ls --depth=0</text></g>
+<g class="a" style="animation-delay:0.20s"><text x="30" y="94" font-size="13" fill="#7c9cbf" >lishika-dev@1.0.0</text><text x="166" y="94" font-size="13" fill="#8b949e" >/home/lishika</text></g>
+<g class="a" style="animation-delay:0.30s"><line x1="52" y1="142" x2="74" y2="142" stroke="#2d333b" stroke-width="1.5"/><text x="84" y="146" font-size="14" fill="#6c9fa8" font-weight="700" >languages</text></g>
+<g class="a" style="animation-delay:0.30s"><rect x="232.0" y="128" width="105.0" height="28" rx="14" fill="#6c9fa8" fill-opacity=".07" stroke="#6c9fa8" stroke-opacity=".45"/><circle cx="245.0" cy="142" r="3" fill="#6c9fa8"/><text x="255" y="146.5" font-size="13" fill="#c9d1d9" >TypeScript</text></g>
+<g class="a" style="animation-delay:0.33s"><rect x="347.0" y="128" width="105.0" height="28" rx="14" fill="#6c9fa8" fill-opacity=".07" stroke="#6c9fa8" stroke-opacity=".45"/><circle cx="360.0" cy="142" r="3" fill="#6c9fa8"/><text x="370.0" y="146.5" font-size="13" fill="#c9d1d9" >JavaScript</text></g>
+<g class="a" style="animation-delay:0.36s"><rect x="462.0" y="128" width="73.4" height="28" rx="14" fill="#6c9fa8" fill-opacity=".07" stroke="#6c9fa8" stroke-opacity=".45"/><circle cx="475.0" cy="142" r="3" fill="#6c9fa8"/><text x="485.0" y="146.5" font-size="13" fill="#c9d1d9" >Python</text></g>
+<g class="a" style="animation-delay:0.39s"><rect x="545.4" y="128" width="57.6" height="28" rx="14" fill="#6c9fa8" fill-opacity=".07" stroke="#6c9fa8" stroke-opacity=".45"/><circle cx="558.4" cy="142" r="3" fill="#6c9fa8"/><text x="568.4" y="146.5" font-size="13" fill="#c9d1d9" >Java</text></g>
+<g class="a" style="animation-delay:0.42s"><rect x="613.0" y="128" width="33.9" height="28" rx="14" fill="#6c9fa8" fill-opacity=".07" stroke="#6c9fa8" stroke-opacity=".45"/><circle cx="626.0" cy="142" r="3" fill="#6c9fa8"/><text x="636.0" y="146.5" font-size="13" fill="#c9d1d9" >C</text></g>
+<g class="a" style="animation-delay:0.45s"><rect x="656.9" y="128" width="49.7" height="28" rx="14" fill="#6c9fa8" fill-opacity=".07" stroke="#6c9fa8" stroke-opacity=".45"/><circle cx="669.9" cy="142" r="3" fill="#6c9fa8"/><text x="679.9" y="146.5" font-size="13" fill="#c9d1d9" >C++</text></g>
+<g class="a" style="animation-delay:0.48s"><rect x="716.6" y="128" width="73.4" height="28" rx="14" fill="#6c9fa8" fill-opacity=".07" stroke="#6c9fa8" stroke-opacity=".45"/><circle cx="729.6" cy="142" r="3" fill="#6c9fa8"/><text x="739.6" y="146.5" font-size="13" fill="#c9d1d9" >MATLAB</text></g>
+<g class="a" style="animation-delay:0.51s"><line x1="52" y1="194" x2="74" y2="194" stroke="#2d333b" stroke-width="1.5"/><text x="84" y="198" font-size="14" fill="#7c9cbf" font-weight="700" >frontend</text></g>
+<g class="a" style="animation-delay:0.51s"><rect x="232.0" y="180" width="65.5" height="28" rx="14" fill="#7c9cbf" fill-opacity=".07" stroke="#7c9cbf" stroke-opacity=".45"/><circle cx="245.0" cy="194" r="3" fill="#7c9cbf"/><text x="255" y="198.5" font-size="13" fill="#c9d1d9" >React</text></g>
+<g class="a" style="animation-delay:0.54s"><rect x="307.5" y="180" width="81.3" height="28" rx="14" fill="#7c9cbf" fill-opacity=".07" stroke="#7c9cbf" stroke-opacity=".45"/><circle cx="320.5" cy="194" r="3" fill="#7c9cbf"/><text x="330.5" y="198.5" font-size="13" fill="#c9d1d9" >Next.js</text></g>
+<g class="a" style="animation-delay:0.57s"><rect x="398.8" y="180" width="120.8" height="28" rx="14" fill="#7c9cbf" fill-opacity=".07" stroke="#7c9cbf" stroke-opacity=".45"/><circle cx="411.8" cy="194" r="3" fill="#7c9cbf"/><text x="421.8" y="198.5" font-size="13" fill="#c9d1d9" >Tailwind CSS</text></g>
+<g class="a" style="animation-delay:0.60s"><rect x="529.6" y="180" width="97.1" height="28" rx="14" fill="#7c9cbf" fill-opacity=".07" stroke="#7c9cbf" stroke-opacity=".45"/><circle cx="542.6" cy="194" r="3" fill="#7c9cbf"/><text x="552.6" y="198.5" font-size="13" fill="#c9d1d9" >Bootstrap</text></g>
+<g class="a" style="animation-delay:0.63s"><rect x="636.7" y="180" width="65.5" height="28" rx="14" fill="#7c9cbf" fill-opacity=".07" stroke="#7c9cbf" stroke-opacity=".45"/><circle cx="649.7" cy="194" r="3" fill="#7c9cbf"/><text x="659.7" y="198.5" font-size="13" fill="#c9d1d9" >HTML5</text></g>
 <g class="a" style="animation-delay:0.66s"><line x1="52" y1="246" x2="74" y2="246" stroke="#2d333b" stroke-width="1.5"/><text x="84" y="250" font-size="14" fill="#9aa5ce" font-weight="700" >backend</text></g>
 <g class="a" style="animation-delay:0.66s"><rect x="232.0" y="232" width="81.3" height="28" rx="14" fill="#9aa5ce" fill-opacity=".07" stroke="#9aa5ce" stroke-opacity=".45"/><circle cx="245.0" cy="246" r="3" fill="#9aa5ce"/><text x="255" y="250.5" font-size="13" fill="#c9d1d9" >Node.js</text></g>
 <g class="a" style="animation-delay:0.69s"><rect x="323.3" y="232" width="81.3" height="28" rx="14" fill="#9aa5ce" fill-opacity=".07" stroke="#9aa5ce" stroke-opacity=".45"/><circle cx="336.3" cy="246" r="3" fill="#9aa5ce"/><text x="346.3" y="250.5" font-size="13" fill="#c9d1d9" >Express</text></g>
