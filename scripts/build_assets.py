@@ -37,10 +37,10 @@ ASSETS = ROOT / "assets"
 # ───────────────────────────── palette / fonts ─────────────────────────────
 C = dict(
     bg="#0d1017", bar="#161a21", panel="#0d1017", border="#2d333b",
-    cyan="#56b6c2", blue="#61afef", deep="#56b6c2", indigo="#9aa5ce",
+    cyan="#6c9fa8", blue="#7c9cbf", deep="#6c9fa8", indigo="#9aa5ce",
     teal="#73b8a8", sky="#8abbd0",
     text="#c9d1d9", white="#e6edf3", mute="#8b949e", dim="#30363d",
-    green="#73c991", amber="#d19a44",
+    green="#86ad8f", amber="#bd9a6a",
 )
 MONO = "'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Courier New',monospace"
 DISPLAY = "'Inter','Segoe UI',Helvetica,Arial,sans-serif"
