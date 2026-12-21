@@ -47,7 +47,7 @@ text{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Courier 
 <g class="a" style="animation-delay:0.86s"><text x="520" y="236" font-size="13" fill="#c9d1d9" >Java</text><rect x="662" y="226" width="150" height="10" rx="3" fill="#30363d"/><rect class="grow" x="662" y="226" width="6.0" height="10" rx="3" fill="#6c9fa8"/><text x="870" y="236" font-size="12" fill="#6c9fa8" text-anchor="end" >4%</text></g>
 <g class="a" style="animation-delay:0.98s"><text x="520" y="270" font-size="13" fill="#c9d1d9" >Jupyter Notebook</text><rect x="662" y="260" width="150" height="10" rx="3" fill="#30363d"/><rect class="grow" x="662" y="260" width="6.0" height="10" rx="3" fill="#6c9fa8"/><text x="870" y="270" font-size="12" fill="#6c9fa8" text-anchor="end" >4%</text></g>
 <circle class="pulse" cx="34" cy="312" r="3.5" fill="#6c9fa8"/>
-<text x="46" y="316" font-size="11" fill="#8b949e" >live · synced 2026-12-20 02:55 UTC</text>
+<text x="46" y="316" font-size="11" fill="#8b949e" >live · synced 2026-12-21 03:14 UTC</text>
 <text x="870" y="316" font-size="11" fill="#30363d" text-anchor="end" >source: GitHub API</text>
 </g>
 <rect x=".5" y=".5" width="899" height="335" rx="14" stroke="#2d333b"/>
